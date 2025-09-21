@@ -1,0 +1,28 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cat and Bulb Switch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="images">
+      <img id="cat" src="cat-img.png" alt="Cat">
+      <img id="eyes" src="cat-eyes-img.png" alt="Cat Eyes">
+      <img id="bulbOn" src="bulb-go-on-img.png" alt="Bulb On">
+      <img id="bulbOff" src="bulb-go-off-img.png" alt="Bulb Off">
+    </div>
+    <div><h2>Switch Status:</h2>
+    <input type="text" id="status" value="Switch On" readonly>
+     </div>
+
+    <div class="buttons">
+      <button id="onBtn" onclick="switchOn()">ON</button>
+      <button id="offBtn" onclick="switchOff()">OFF</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
